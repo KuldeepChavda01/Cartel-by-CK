@@ -73,7 +73,7 @@ CLIENT/
 1. **Clone the repository**:
 
 ```bash
-git clone https://github.com/KuldeepChavda01/CK_Cartel
+git clone https://github.com/KuldeepChavda01/Cartel-by-CK
 
 ```
 
